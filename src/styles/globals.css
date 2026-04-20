@@ -1,0 +1,115 @@
+.carousel img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#__next {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.card img {
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+.card {
+  background: linear-gradient(135deg, #ffffff, #f8f9fa);
+}
+.custom-navbar {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  padding: 12px 0;
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #fff !important;
+  margin-left: 15px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #e0f7ff !important;
+}
+/* Footer */
+.custom-footer {
+  background: linear-gradient(90deg, #235886, #00f2fe);
+  color: #fff;
+  padding: 20px 0;
+}
+
+/* Links */
+.footer-links a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #e0f7ff;
+}
+
+/* Icons */
+.footer-icons i {
+  font-size: 20px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-icons i:hover {
+  transform: scale(1.2);
+  color: #e0f7ff;
+}
